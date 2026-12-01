@@ -16,9 +16,9 @@
 - AI 말동무 페르소나·대화 기록·TTS·위기 감지 흐름 구현
 - Azure AI Search 기반 RAG 연결과 검색 최소 점수 정책 적용
 - 나들이 코스 DB 연동 및 지역·시간·취향 기반 추천 점수 계산
-- 지도·Google 로그인·요금 기능 브랜치 통합과 충돌 해결
+- 지도·Google 로그인·요금 기능 등 팀원별 기능 브랜치 통합과 병합 충돌 해결
 - 계정 데이터 분리, 인증 정보 암호화 및 세션 저장 개선
-- 로컬 실행 버전과 Vercel 배포 구성
+- 통합본 실행 환경을 정리하고 Azure App Service에 배포
 
 ## 기술 구성
 
@@ -27,8 +27,9 @@
 | Frontend | Next.js, React, JavaScript |
 | Backend | FastAPI, Python |
 | Data | PostgreSQL, pgvector, SQLite |
-| Cloud & AI | Azure AI Search, Azure OpenAI, Azure Blob Storage |
+| Cloud & AI | Azure AI Search, Azure OpenAI, Azure Blob Storage, Azure App Service |
 | Integration | Naver Maps API, Google OAuth |
+| Collaboration | Git, 기능 브랜치 통합, 병합 충돌 해결 |
 
 ## 로컬 실행
 
